@@ -1,5 +1,21 @@
 #include <Arduino.h>
 
+#define TRIGER_PIN 11
+#define ECHO_PIN 12
+#define ANALOG_READ_IR_LEFT A4
+#define DIGITAL_READ_IR_LEFT 7
+#define ANALOG_READ_IR_RIGHT A5
+#define DIGITAL_READ_IR_RIGHT 8
+
+#define PIN_LEFT_MOTOR_SPEED 5
+#define PIN_LEFT_MOTOR_FORWARD A0
+#define PIN_LEFT_MOTOR_REVERSE A1
+#define PIN_LEFT_ENCODER 2
+
+#define PIN_RIGHT_MOTOR_SPEED 6
+#define PIN_RIGHT_MOTOR_FORWARD A2
+#define PIN_RIGHT_MOTOR_REVERSE A3
+#define PIN_RIGHT_ENCODER 3
 
 static const unsigned long BAUD = 115200;
 static const size_t LINE_BUF = 128;
