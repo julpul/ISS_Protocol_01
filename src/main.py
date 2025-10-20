@@ -67,8 +67,6 @@ def main_menu() -> None:
             payload = ""
             if cmd in {"M", "R", "V"}:
                 payload = input("Podaj wartość: ").strip()
-                if not payload.isdigit():
-                    ...
             try:
                 ok, resp = client.send_with_retry(cmd, payload)
                 if not ok:
